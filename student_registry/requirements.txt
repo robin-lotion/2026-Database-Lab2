@@ -1,0 +1,4 @@
+PyMySQL>=1.1.0
+
+# GUI 使用 Python 内置 Tkinter，无需安装 PyQt6。
+# 若本机 PyQt6 可正常使用，也可自行安装 PyQt6>=6.6.0 并使用旧版界面。
